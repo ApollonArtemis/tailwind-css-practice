@@ -1,5 +1,5 @@
 {
-  "name": "tailwind",
+  "name": "tailwind-css-practice",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -11,5 +11,9 @@
   "devDependencies": {
     "typescript": "~6.0.2",
     "vite": "^8.0.10"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.2.4",
+    "tailwindcss": "^4.2.4"
   }
 }
